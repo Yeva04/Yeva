@@ -1,4 +1,4 @@
-# Hi there, I'm Favour Yeva Ojobor 👋
+# Hi there, I'm Favour Ogayicha Ojobor 👋 aka Yeva
 
 ### Software Developer | Flutter Developer 
 
